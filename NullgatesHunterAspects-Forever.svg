@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Nullgate's Hunter Aspects - Forever: a hawk's head in profile over a crossed arrow, in forest-green light -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#232d3d"/>
+      <stop offset="1" stop-color="#0f141c"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f0d27a"/>
+      <stop offset="0.5" stop-color="#c9a54e"/>
+      <stop offset="1" stop-color="#8a6a26"/>
+    </linearGradient>
+    <radialGradient id="aura" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#b8f07a" stop-opacity="0.45"/>
+      <stop offset="0.6" stop-color="#4f9a2f" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#2f6a1f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="feather" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e8c48a"/>
+      <stop offset="1" stop-color="#8a5a2b"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+  </defs>
+
+  <!-- frame -->
+  <rect x="20" y="20" width="472" height="472" rx="64" fill="url(#bg)"/>
+  <rect x="20" y="20" width="472" height="472" rx="64" fill="none" stroke="url(#gold)" stroke-width="16"/>
+  <rect x="44" y="44" width="424" height="424" rx="44" fill="none" stroke="#c9a54e" stroke-opacity="0.35" stroke-width="3"/>
+
+  <!-- forest glow -->
+  <circle cx="256" cy="262" r="200" fill="url(#aura)"/>
+
+  <!-- the arrow, crossing behind the hawk -->
+  <g stroke-linecap="round">
+    <path d="M104 404 L404 120" stroke="#c9a54e" stroke-width="10"/>
+    <path d="M404 120 L370 126 M404 120 L398 154" stroke="#e6e6e6" stroke-width="10"/>
+    <path d="M104 404 L96 372 M104 404 L72 396 M122 388 L114 356 M122 388 L90 380" stroke="#7fbf4f" stroke-width="8"/>
+  </g>
+
+  <!-- the hawk's head in profile, facing right -->
+  <path d="M168 360 C150 290 170 210 232 168 C286 132 350 148 372 196 C382 218 378 236 360 246 L322 262 C300 300 268 340 224 376 Z"
+        fill="#e8c48a" opacity="0.4" filter="url(#glow)"/>
+  <path d="M168 360 C150 290 170 210 232 168 C286 132 350 148 372 196 C382 218 378 236 360 246 L322 262 C300 300 268 340 224 376 Z"
+        fill="url(#feather)" stroke="#4a2c12" stroke-width="6" stroke-linejoin="round"/>
+  <!-- white face and the hooked beak -->
+  <path d="M262 186 C300 168 344 176 362 206 C340 214 318 222 296 236 C282 220 270 204 262 186 Z" fill="#f6efe0" stroke="#4a2c12" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M356 204 C384 206 404 222 400 246 C392 238 380 236 362 246 Z" fill="#f0c040" stroke="#4a2c12" stroke-width="5" stroke-linejoin="round"/>
+  <!-- the eye -->
+  <circle cx="318" cy="204" r="13" fill="#f0c040" stroke="#4a2c12" stroke-width="4"/>
+  <circle cx="321" cy="204" r="6" fill="#1a1008"/>
+  <!-- feather lines -->
+  <path d="M206 300 C214 278 226 262 244 250 M190 330 C198 306 212 290 232 278" fill="none" stroke="#4a2c12" stroke-opacity="0.55" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- sparks -->
+  <circle cx="140" cy="150" r="6" fill="#b8f07a" opacity="0.8"/>
+  <circle cx="400" cy="380" r="6" fill="#b8f07a" opacity="0.7"/>
+</svg>
